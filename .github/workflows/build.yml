@@ -13,6 +13,11 @@ jobs:
       image: ps2dev/ps2dev:latest
 
     steps:
+      - name: Instalar ferramentas
+        run: |
+          apt-get update
+          apt-get install -y make
+
       - name: Baixar projeto
         uses: actions/checkout@v4
 
