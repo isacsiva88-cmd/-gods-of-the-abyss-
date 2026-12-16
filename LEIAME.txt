@@ -1,0 +1,37 @@
+GODS OF THE ABYSS - Fase 1: Reino dos Mortos
+Projeto-fonte para PlayStation 2 (PS2SDK + gsKit).
+
+IMPORTANTE
+Este ZIP contem codigo-fonte. Ele ainda nao e uma ISO pronta.
+A ISO e criada pelo workflow do GitHub Actions depois de uma compilacao bem-sucedida.
+
+GERAR A ISO PELO CELULAR ANDROID
+1. Extraia este ZIP no celular.
+2. Entre em https://github.com e crie um repositorio vazio chamado gods-of-the-abyss.
+3. No repositorio, use Add file > Upload files.
+4. Envie TODOS os arquivos e pastas deste projeto, incluindo a pasta oculta .github/workflows/build.yml.
+   Se o navegador nao mostrar arquivos ocultos, crie a pasta .github/workflows no GitHub e adicione build.yml manualmente.
+5. Confirme o envio (Commit changes).
+6. Abra a aba Actions. O workflow Build PS2 ISO deve iniciar.
+7. Abra a execucao mais recente. Se ficar verde, procure Artifacts e baixe gods-of-the-abyss-ps2.
+8. Extraia o artefato e teste gods.iso no AetherSX2/NetherSX2 ou PCSX2.
+
+Se a compilacao ficar vermelha, abra a execucao e copie as linhas finais do log para pedir ajuda.
+
+COMPILAR EM UM AMBIENTE COM PS2SDK
+make clean
+make iso
+
+CONTROLES (controle DualShock 2)
+Analogico esquerdo: andar
+Analogico direito: girar a camera
+Quadrado: combo
+Triangulo: golpe pesado
+Circulo: esquiva
+L1: bloqueio
+R1 + Quadrado: Corte Abissal
+R1 + Circulo: Explosao Sombria
+R1 + Triangulo: Furia Divina (barra de furia cheia)
+START: iniciar/reiniciar
+
+A ISO precisa ser testada no emulador. A compatibilidade e o desempenho ainda nao foram verificados.
