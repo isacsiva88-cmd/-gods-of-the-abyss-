@@ -1,3 +1,4 @@
+
 name: Build PS2 ISO
 
 on:
@@ -26,3 +27,4 @@ jobs:
           name: gods-of-the-abyss-ps2
           path: gods.iso
           if-no-files-found: error
+          
