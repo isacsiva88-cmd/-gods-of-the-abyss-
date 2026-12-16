@@ -1,0 +1,28 @@
+name: Build PS2 ISO
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: ps2dev/ps2dev:latest
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Compilar jogo
+        run: |
+          make clean
+          make iso
+
+      - name: Salvar ISO
+        uses: actions/upload-artifact@v4
+        with:
+          name: gods-of-the-abyss-ps2
+          path: gods.iso
+          if-no-files-found: error
